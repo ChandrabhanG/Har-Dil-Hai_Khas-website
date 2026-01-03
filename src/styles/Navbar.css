@@ -1,0 +1,51 @@
+.navbar {
+    align-items: center;
+    height: 80px;
+    padding: 0 20px;
+    width: 100%;
+    background-color: #ffffff;
+    position: relative;
+    font-family: 'Segoe UI', 'Roboto', sans-serif;
+    /* approximate match */
+    font-weight: bold;
+    color: #1a1a4b;
+    /* dark blue, tweak as needed */
+}
+
+body
+{
+    display: block;
+}
+
+/* Text styling */
+/* .navbar-brand {
+    font-size: 1.6rem;
+    margin-left: 10px;
+    margin-top: 5px;
+} */
+
+/* Bottom gradient shadow effect */
+.navbar::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 8px;
+    width: 100%;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.25), transparent);
+    z-index: 1;
+}
+
+/* Optional: Decorative dots (can be replaced with image if needed) */
+.navbar::before {
+    content: '';
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 15px;
+    background-image: radial-gradient(rgba(0, 0, 0, 0.08) 12%, transparent 12%);
+    background-size: 15px 15px;
+    background-repeat: repeat-x;
+    opacity: 0.4;
+}

@@ -1,0 +1,257 @@
+/* ArrhythmiasDetailsPage.css */
+
+.arrhythmia-page {
+  max-width: 1450px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+  font-family: 'AvenirNext', system-ui, Helvetica, Arial, sans-serif;
+  color: #333;
+}
+
+.section {
+  margin-bottom: 4rem;
+  animation: fadeInUp 0.8s ease-out;
+} 
+
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: #1a1a4b;
+  margin-bottom: 1.5rem;
+  border-left: 6px solid #1010EB;
+  padding-left: 1rem;
+}
+
+.small-heading {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #1010EB;
+  margin: 1.5rem 0 1rem;
+}
+
+/* FONT SIZE UPDATE */
+.section p,
+.section ul li,
+.section-text {
+  font-size: 20px !important;
+}
+
+.section-text {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+  color: #333;
+}
+
+.section p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 1rem;
+}
+
+.section ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 1rem 0;
+}
+
+.section ul li {
+  margin-bottom: 0.75rem;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  position: relative;
+  padding-left: 1.5rem;
+}
+
+.section ul li::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  color: black;
+  font-weight: bold;
+  font-size: 1.3rem;
+}
+
+.section h4 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #1a1a4b;
+  margin: 1.5rem 0 1rem;
+}
+
+/* Image Container */
+.image-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 2rem 0;
+  padding: 2rem;
+  /* background: #f2f2f2; */
+  border-radius: 12px;
+}
+
+.diagram-img {
+  max-width: 900px;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.diagram-img:hover {
+  transform: scale(1.02);
+}
+
+.reference-text {
+  font-size: 0.9rem;
+  color: #6b7280;
+  font-style: italic;
+  margin-top: 1rem;
+  text-align: center;
+}
+
+/* Two Column Layout */
+.two-column {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.1rem;
+  margin: 2rem 0;
+  padding: 2rem;
+  background: #f9fafb;
+  border-radius: 12px;
+  border-left: 4px solid #7c3aed;
+}
+
+.two-column > div {
+  padding: 1rem;
+}
+
+.two-column h4 {
+  color: #7c3aed;
+  margin-bottom: 1rem;
+  font-size: 1.4rem;
+}
+
+/* Horizontal Rule */
+hr {
+  border: none;
+  border-top: 2px dotted #999;
+  margin: 3rem 0;
+}
+
+.two-column-list {
+ columns: 2;
+  -webkit-columns: 2;
+  -moz-columns: 2;
+  column-gap: 5px;  /* minimal gap */
+  /* margin: 0 !important; */
+  margin-left: 38;
+  padding-left: 5px; /* reduce left push */
+  
+}
+
+.two-column-list li {
+    margin-bottom: 2px !important; /* almost no spacing */
+  line-height: 1.1; /* tight line spacing */
+  padding-left: 12px; /* reduce bullet indent */
+}
+
+
+.two-column-list li::before {
+  font-size: 1rem; /* smaller bullet */
+  left: 0;
+}
+
+.two-column-list > :nth-child(n+4) {
+  margin-left: -140px; /* adjust to fit your layout */
+}
+
+.back-btn {
+ padding: 12px 30px;
+  border-radius: 999px;
+  border: 2px solid #7c3aed;
+  background: white;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: .3s;
+}
+
+.back-btn:hover {
+  background: #0a0abf;
+  transform: scale(1.03);
+}
+
+.back-btn-right {
+  text-align: right;
+  margin-top: 20px;
+}
+
+
+@media (max-width: 768px) {
+  .two-column-list {
+    columns: 1;    /* Mobile responsive */
+  }
+}
+
+
+/* Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .arrhythmia-page {
+    padding: 2rem 1rem;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .two-column {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding: 1.5rem;
+  }
+
+  .image-container {
+    padding: 1rem;
+  }
+
+  .diagram-img {
+    max-width: 100%;
+  }
+
+  .section h4 {
+    font-size: 1.2rem;
+  }
+
+  .small-heading {
+    font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .section-title {
+    font-size: 1.8rem;
+  }
+
+  .section p,
+  .section-text {
+    font-size: 1rem;
+  }
+
+  .two-column {
+    padding: 1rem;
+  }
+}

@@ -1,0 +1,149 @@
+.cad-container {
+  max-width: 1450px;
+  margin: auto;
+  padding: 30px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+}
+
+.cad-title {
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: #1a1a4b;
+  border-left: 5px solid #1010EB;
+  padding-left: 12px;
+  margin-bottom: 20px;
+}
+
+.cad-heading {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #1010EB;
+  margin: 1.5rem 0 1rem;
+}
+
+.cad-subheading {
+  font-size: 22px;
+  font-weight: 600;
+  margin-top: 15px;
+}
+
+.cad-text {
+  font-size: 20px;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+.cad-list {
+  margin-left: 38px;
+ font-size: 18px;
+  color: #333;
+  margin-bottom: 5px;
+  padding-left: 20px;
+}
+
+.cad-list li {
+  margin-bottom: 6px;
+}
+.cad-grid > :nth-child(2) {
+  margin-left: -140px;  /* pulls the second column closer */
+}
+
+.cad-warning {
+  margin-top: 10px;
+  font-size: 20px;
+  color: #333;
+  margin-bottom: 12px;
+  /* font-weight: bold; */
+}
+
+.cad-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0px;
+  margin: 10px 0;
+}
+
+/* Checklist style with tick marks */
+.checklist li {
+  list-style: none;
+  position: relative;
+  padding-left: 25px;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.cad-bg {
+  background-color: lightgray;
+  padding: 20px 25px;
+  margin: 25px 0;
+  border-radius: 12px;
+
+  /* Center all items inside */
+  display: flex;
+  flex-direction: column;
+  /* align-items: center; */
+  justify-content: center;
+
+  /* Optional: gives a nice shadow */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+.cad-bg:hover{
+   transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(124, 58, 237, 0.2);
+}
+
+
+.checklist li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: black;
+  font-weight: bold;
+}
+
+/* FAQ ordered list */
+.cad-ordered-list {
+  margin-left: 20px;
+  font-size: 21px;
+}
+
+.cad-ordered-list li {
+  margin-bottom: 15px;
+}
+
+.faq-question {
+  font-weight: 600;
+  color: black;
+  display: block;
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+.back-btn {
+  background: #1010EB;
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 18px;
+  margin: 15px 0;
+  transition: 0.3s ease;
+}
+
+.back-btn:hover {
+  background: #0a0abf;
+  transform: scale(1.03);
+}
+
+
+
+@media (max-width: 768px) {
+  .cad-grid {
+    flex-direction: column;
+  }
+}
+
+

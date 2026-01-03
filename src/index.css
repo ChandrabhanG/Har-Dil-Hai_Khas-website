@@ -1,0 +1,817 @@
+/* Root Variables */
+:root {
+  --primary-purple: #7c3aed;
+  --dark-purple: #1a1a4b;
+  --light-gray: #f2f2f2;
+  --text-gray: #333;
+  --border-gray: #e5e7eb;
+}
+
+/* Base Styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'AvenirNext', system-ui, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  color: var(--text-gray);
+  overflow-x: hidden;
+}
+
+/* Hero Section */
+.hero-section {
+  width: 100%;
+  min-height: 100vh;
+  
+}
+
+
+/* Floating Circular Logo Over Banner */
+.floating-logo {
+  position: absolute;
+  left: 4%;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 350px;
+  height: auto;
+  /* z-index: 10; */
+  /* animation: fadeIn 1.2s ease-out; */
+}
+
+@media (max-width: 768px) {
+  .floating-logo {
+    position: relative;
+    top: 0;
+    left: 0;
+    transform: none;
+    margin-bottom: 1rem;
+    width: 160px;
+  }
+}
+
+
+.hero-banner {
+  position: relative;
+  /* background: linear-gradient(135deg, #dbeafe 0%, #f3f4f6 100%); */
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 2rem;
+  overflow: hidden;
+  padding: 0;
+  margin: 0;
+
+}
+
+.image-block {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.campaign-logo {
+  max-width: 300px;
+  height: auto;
+}
+
+.hero-content {
+  text-align: center;
+  z-index: 2;
+}
+
+/* .hero-title {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: var(--dark-purple);
+  margin-bottom: 1rem;
+  animation: fadeInUp 0.8s ease-out;
+} */
+
+.hero-title {
+  font-size: 3.3rem;
+  font-weight: 600;
+  position: relative;
+  display: inline-block;
+  padding-bottom: 1px;
+  color: #140F4B;
+}
+
+.hero-title::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  width: 500px;
+  height: 2px;
+  background-color: black;
+  border-radius: 4px;
+  animation: fadeIn 0.9s ease-out;
+}
+
+
+.hero-subtitle {
+  font-size: 2rem;
+  color: #1010EB;
+  font-style: italic;
+  animation: fadeInUp 1s ease-out;
+}
+
+/* Content Container */
+.content-container {
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 2rem;
+  margin-top: 0px; /* previously maybe 60-80px */
+  padding-top: 10px;
+}
+
+/* Sections */
+.intro-section {
+  margin: 3rem 0;
+}
+
+.intro-text {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: var(--text-gray);
+  text-align: justify;
+}
+
+.about-section {
+  margin: 3rem 0;
+}
+
+.section-heading {
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: var(--dark-purple);
+  margin-bottom: 1.5rem;
+  /* border-left: 6px solid var(--primary-purple); */
+  padding-left: -1rem;
+}
+
+.section-text {
+  font-size: 20px;
+  line-height: 1.8;
+  color: var(--text-gray);
+  margin-bottom: 1rem;
+}
+
+/* Divider */
+.divider {
+  border-top: 2px dotted #999;
+  margin: 3rem 0;
+  width: 100%;
+}
+
+.top-banner-image {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  background: #ffffff;
+}
+
+.banner-img {
+  width: 100%;
+  height: auto;
+  max-height: 650px;
+  object-fit: cover;
+}
+
+
+/* Grid Section for Did You Know */
+.grid-section {
+  display: grid;
+  grid-template-columns: 0.5fr 1fr;
+  column-gap: 3rem;
+  border-left: 6px solid var(--light-gray);
+  padding: 3rem;
+  border-radius: 16px;
+  align-items: center;
+  margin: 2rem 0;
+  background-color: var(--light-gray);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.grid-section:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(124, 58, 237, 0.2);
+}
+
+.grid-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.info-image {
+  max-width: 220px;
+  height: auto;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.info-image:hover {
+  transform: scale(1.05);
+}
+
+.grid-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.grid-content h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: var(--dark-purple);
+}
+
+.grid-content ul {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 1rem;
+}
+
+.grid-content ul li {
+  margin-bottom: 1.5rem;
+  font-size: 20px;
+  line-height: 1.6;
+  color: var(--text-gray);
+  position: relative;
+  padding-left: 1.5rem;
+  /* display: flex; */
+  align-items: center; /* <-- Add this */
+}
+
+.grid-content ul li::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  /* color: var(--primary-purple); */
+  font-weight: bold;
+  font-size: 1.5rem;
+   top: 30%; /* center */
+  transform: translateY(-50%); /* adjust middle alignment */
+}
+
+/* .grid-content ul li strong {
+  color: var(--primary-purple);
+} */
+
+@media (max-width: 768px) {
+  .grid-section {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding: 2rem;
+    text-align: center;
+  }
+
+  .grid-content {
+    align-items: center;
+  }
+
+  .grid-content ul li {
+    text-align: left;
+  }
+}
+
+/* Arrhythmia Section */
+.arrhythmia-main-section {
+ padding: 2.5rem;
+  margin: 2rem 0;
+  border-radius: 16px;
+  border-left: 6px solid var(--light-gray);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.arrhythmia-main-section:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(124, 58, 237, 0.2);
+}
+
+.arrhythmia-content-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.arrhythmia-text {
+  margin-top: 12px;
+  color: #444;
+  font-size: 18px;
+  line-height: 1.65;
+  animation: fadeInLeft 0.8s ease-out;
+}
+
+.arrhythmia-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: fadeInRight 0.8s ease-out;
+}
+/* ============================
+   NEW ARRHYTHMIA SECTION
+============================ */
+
+.arrhythmia-wrapper {
+    background: white;
+  padding: 2.5rem;
+  margin: 2rem 0;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-left: 6px solid var(--light-gray);
+  transition: transform 0.3s ease, box-shadow 0.3s ease; 
+  
+}
+
+.arrhythmia-wrapper:hover {
+   transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(124, 58, 237, 0.2);
+}
+
+
+/* LEFT TEXT BLOCK */
+.arrhythmia-left {
+  flex: 1;
+}
+
+.arrhythmia-heading {
+  font-size: 37px;
+  font-weight: 600;
+  line-height: 1.3;
+  border-left: 6px solid #1010EB;
+  padding-left: 12px;
+  color: #140F4B;
+}
+
+
+
+.arrhythmia-text {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-top: 12px;
+  color: #444;
+  font-size: 20px;
+}
+
+/* RIGHT IMAGE BLOCK */
+.arrhythmia-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.arrhythmia-img {
+  width: 80%;
+  max-width: 500px;
+  height: auto;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.arrhythmia-img:hover {
+  transform: scale(1.05);
+}
+
+/* BRADYCARDIA & TACHYCARDIA BLOCKS */
+.arrhythmia-item {
+  margin-bottom: 35px;
+  margin-left: 25px;
+  
+}
+
+.sub-heading {
+  font-size: 37px;
+  font-weight: 600;
+  border-left: 6px solid #1010EB;
+  padding-left: 10px;
+  margin-bottom: 6px;
+  color: #140F4B;
+}
+
+.small-title {
+  font-weight: bold;
+  color: #1010EB;
+   margin: 6px 0;
+  font-size: 20px;
+}
+
+.arrhythmia-description {
+  line-height: 1.7;
+  color: #555;
+  font-size: 20px;
+}
+
+/* CTA BUTTON SPACING */
+.arrhythmia-wrapper .cta-button {
+  margin-top: 15px;
+}
+
+
+/* ============================
+   NEW ARRHYTHMIA SECTION
+============================ */
+
+.arrhythmia-wrapper {
+  margin-top: 50px;
+  padding: 20px;
+}
+
+.arrhythmia-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 40px;
+  margin-left: 25px;
+ 
+}
+
+/* LEFT TEXT BLOCK */
+.arrhythmia-left {
+  flex: 1;
+}
+
+
+.rhythm-image {
+  max-width: 100%;
+  max-height: 450px;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.rhythm-image:hover {
+  transform: scale(1.05);
+}
+
+.expanded-content {
+ padding: 2.5rem;
+  margin: 2rem 0;
+  border-radius: 16px;
+  border-left: 6px solid var(--light-gray);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: fadeSlide 0.3s ease-in-out;
+}
+@keyframes fadeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .arrhythmia-main-section {
+    padding: 2rem;
+  }
+
+  .arrhythmia-content-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+/* Buttons */
+.cta-button {
+ padding: 12px 30px;
+  border-radius: 999px;
+  border: 2px solid #7c3aed;
+  background: white;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: .3s;
+}
+
+.cta-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(124, 58, 237, 0.3);
+}
+
+.cta-button.primary {
+  background: white;
+  color: var(--primary-purple);
+  border-color: white;
+}
+
+.cta-button.primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(124, 58, 237, 0.3);
+}
+
+.cta-button.secondary {
+  margin-top: 1rem;
+  color: #1010EB;
+  border-color: #1010EB;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+/* Tabs Section */
+.rhythm-tabs-section {
+  margin: 4rem 0;
+}
+
+.tabs-header {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  border-bottom: 2px solid var(--border-gray);
+}
+
+.tab-button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem 2rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  background: transparent;
+  border: none;
+  border-bottom: 3px solid transparent;
+  color: var(--text-gray);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.tab-button:hover {
+  color: var(--primary-purple);
+}
+
+.tab-button.active {
+  color: var(--primary-purple);
+  border-bottom-color: var(--primary-purple);
+}
+
+.tab-content {
+  animation: fadeIn 0.4s ease-out;
+}
+
+.rhythm-card {
+  /* background: white; */
+  padding: 2.5rem;
+  margin: 2rem 0;
+  border-radius: 16px;
+  /* box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); */
+  /* border-left: 6px solid var(--light-gray); */
+  /* transition: transform 0.3s ease, box-shadow 0.3s ease; */
+}
+
+/* .rhythm-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(124, 58, 237, 0.2);
+} */
+
+.rhythm-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--dark-purple);
+  margin-bottom: 1rem;
+}
+
+.rhythm-type {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #1010EB;
+  margin-bottom: 1rem;
+}
+
+.rhythm-description {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: var(--text-gray);
+}
+
+/* Condition Cards */
+.condition-card {
+    background: white;
+  padding: 2.5rem;
+  margin: 2rem 0;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-left: 6px solid var(--light-gray);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.condition-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(124, 58, 237, 0.2);
+}
+
+.condition-title {
+  font-size: 3.1rem;
+  font-weight: 600;
+  color: var(--dark-purple);
+  margin-bottom: 1rem;
+}
+
+/* CTA Section */
+.cta-section {
+  background: white;
+  padding: 2.5rem;
+  margin: 2rem 0;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-left: 6px solid var(--light-gray);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.cta-section:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(124, 58, 237, 0.2);
+}
+
+.cta-heading {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+.cta-text {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  max-width: 800px;
+  margin-bottom: 2rem;
+}
+
+/* References */
+.references-section {
+  background: white;
+  padding: 2.5rem;
+  margin: 2rem 0;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-left: 6px solid var(--light-gray);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.references-section:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(124, 58, 237, 0.2);
+} 
+
+.references-title {
+  font-weight: 700;
+  font-size: 28px;
+  margin-bottom: 1rem;
+  color: var(--dark-purple);
+}
+
+.reference-list {
+  font-size: 17px;
+  color: black;
+  line-height: 1.6;
+  margin-bottom: 0.5rem;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes expandDown {
+  from {
+    opacity: 0;
+    max-height: 0;
+  }
+  to {
+    opacity: 1;
+    max-height: 500px;
+  }
+}
+
+.pulse-animation {
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+.fade-in {
+  animation: fadeInUp 0.8s ease-out;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2.5rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.5rem;
+  }
+
+  .section-heading {
+    font-size: 2rem;
+  }
+
+  .arrhythmia-content-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tabs-header {
+    flex-direction: column;
+  }
+
+  .tab-button {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .content-container {
+    padding: 1rem;
+  }
+
+  .arrhythmia-main-section {
+    padding: 1.5rem;
+  }
+
+  .cta-heading {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.2rem;
+  }
+
+  .campaign-logo {
+    max-width: 200px;
+  }
+
+  .section-heading {
+    font-size: 1.5rem;
+  }
+
+  .cta-button {
+    padding: 0.75rem 1.5rem;
+    font-size: 0.9rem;
+  }
+}
